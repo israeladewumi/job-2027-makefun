@@ -2,8 +2,9 @@
 
 Writes one sentence to entry.txt: a prediction about what AI
 does to one specific job by 2027. The job is data annotation,
-and the twist is pinned to how that work is really paid: per
-task, per disagreement, against labels the worker wrote.
+told through one worker, and the twist is pinned to how that
+work is really paid: per task, per disagreement, against the
+very labels the worker wrote to train the model.
 """
 
 import os
@@ -11,7 +12,7 @@ import sys
 
 
 def build_line():
-    opening = "By 2027, data annotators will spend their shifts "
+    opening = "By 2027, the data annotator spends their shifts "
     twist = "grading the model trained on their own labels, "
     sting = "paid per disagreement with themselves."
     return opening + twist + sting
